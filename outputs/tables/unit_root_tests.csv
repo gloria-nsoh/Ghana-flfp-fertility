@@ -1,0 +1,13 @@
+variable,series,lags,DF_statistic
+flfp,level,0,2.032375146940339
+flfp,level,1,-1.1728998393854198
+flfp,1st difference,0,-1.5692944556497055
+flfp,1st difference,1,-1.2240199898845046
+flfp,2nd difference,0,-5.575148444325625
+flfp,2nd difference,1,-0.724303889640634
+tfr,level,0,-0.5943188621105304
+tfr,level,1,-0.6408953109878106
+tfr,1st difference,0,-3.0955965050639227
+tfr,1st difference,1,-2.830773426611323
+tfr,2nd difference,0,-5.596972776588432
+tfr,2nd difference,1,-4.5353309644110045
