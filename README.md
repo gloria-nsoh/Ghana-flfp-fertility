@@ -25,7 +25,8 @@ On a computer: pip install -r requirements.txt, then open notebooks/analysis.ipy
 
 ## Use of AI
 
- Claude suggested the statistical methods, drafted the Python notebook, the GitHub Actions workflow, `requirements.txt` and the technical README files, and helped me troubleshoot the GitHub upload. Relevant files: `notebooks/analysis.ipynb`, `.github/workflows/analysis.yml`, `requirements.txt`, `README.md`, `data/README.md`.
+ Claude assisted in brainstorming the statistical methods, drafting the Python notebook, the GitHub Actions workflow, `requirements.txt` and the technical README files, and helped me troubleshoot the GitHub upload. Relevant files: `notebooks/analysis.ipynb`, `.github/workflows/analysis.yml`, `requirements.txt`, `README.md`, `data/README.md`.
 
 How I checked the code: I ran the notebook with GitHub Actions and the run completed successfully. I compared the 2000 and 2024 values in the output table with the World Bank data. I read through the notebook's steps and also conducted on the checks on the files output/tables if it matches my tables in my work.
-After my paper work I uploaded it on cloud to point out gramatical errors for me so that i could rectify them.
+Cloud was further used to check grammatical errors and consistency in my write-up.
+
